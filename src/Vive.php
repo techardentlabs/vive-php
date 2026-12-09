@@ -6,7 +6,7 @@ namespace Vive;
 
 class Vive
 {
-    private const DEFAULT_BASE_URL = 'https://app.getvive.ai';
+    private const DEFAULT_BASE_URL = 'https://api.routme.io';
 
     private string $apiKey;
     private string $baseUrl;
