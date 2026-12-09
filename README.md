@@ -1,6 +1,8 @@
 # vive/sdk
 
-Official PHP client for the [Vive](https://app.getvive.ai) WhatsApp messaging API.
+Official PHP client for the [RoutMe](https://routme.io) WhatsApp messaging API.
+
+RoutMe was formerly called Vive. Package, module and class names keep the `vive` prefix for now.
 
 ```bash
 composer require vive/sdk
@@ -18,4 +20,4 @@ $message = $vive->sendText('15551234567', 'Your order shipped.', 'order-4417-shi
 - Automatic retry of `429` and `5xx`; never retries `4xx`
 - Constant-time webhook signature verification
 
-Full documentation: <https://docs.getvive.ai>.
+Full documentation: <https://docs.routme.io>. Product: <https://routme.io>.

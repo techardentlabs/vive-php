@@ -1,13 +1,13 @@
 {
   "name": "vive/sdk",
-  "description": "Official PHP client for the Vive WhatsApp messaging API",
+  "description": "Official PHP client for the RoutMe WhatsApp messaging API",
   "type": "library",
   "license": "MIT",
-  "homepage": "https://docs.getvive.ai",
-  "keywords": ["whatsapp", "messaging", "vive", "whatsapp-cloud-api", "sdk"],
-  "authors": [{ "name": "Vive" }],
+  "homepage": "https://routme.io",
+  "keywords": ["whatsapp", "messaging", "vive", "routme", "whatsapp-cloud-api", "sdk"],
+  "authors": [{ "name": "RoutMe", "homepage": "https://routme.io" }],
   "support": {
-    "docs": "https://docs.getvive.ai",
+    "docs": "https://docs.routme.io",
     "issues": "https://github.com/techardentlabs/vive-php/issues",
     "source": "https://github.com/techardentlabs/vive-php"
   },
