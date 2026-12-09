@@ -169,7 +169,7 @@ class Vive
         $headers = [
             'Authorization: Bearer ' . $this->apiKey,
             'Content-Type: application/json',
-            'User-Agent: vive-php/1.0',
+            'User-Agent: vive-php/1.1',
         ];
         if ($idempotencyKey !== null) {
             $headers[] = 'Idempotency-Key: ' . $idempotencyKey;

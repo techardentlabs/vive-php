@@ -5,7 +5,7 @@
   "license": "MIT",
   "homepage": "https://routme.io",
   "keywords": ["whatsapp", "messaging", "vive", "routme", "whatsapp-cloud-api", "sdk"],
-  "authors": [{ "name": "RoutMe", "homepage": "https://routme.io" }],
+  "authors": [{ "name": "RoutMe", "email": "dev@routme.io", "homepage": "https://routme.io" }],
   "support": {
     "docs": "https://docs.routme.io",
     "issues": "https://github.com/techardentlabs/vive-php/issues",
